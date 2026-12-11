@@ -51,7 +51,7 @@ java -cp out com.college.library.LibraryTest
 Sample member ID is `1`, sample ISBNs are `101` to `105`, admin PIN is `1234`.
 
 ## Screenshot
-(add your own screenshot of the program running here)
+![Java Project Output](library-output.png)
 
 ## Things I want to add later
 - Connect to a MySQL database using JDBC
